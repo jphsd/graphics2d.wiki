@@ -1,4 +1,4 @@
-# Graphics2D
+# [Graphics2D](https://github.com/jphsd/graphics2d/wiki/Home)
 ## [1 Introduction](https://github.com/jphsd/graphics2d/wiki/1-Introduction)
 ## [2 Path](https://github.com/jphsd/graphics2d/wiki/2-Path)
 ## [3 Path Factories](https://github.com/jphsd/graphics2d/wiki/3-Path-Factories)
