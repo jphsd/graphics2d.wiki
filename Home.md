@@ -1,1 +1,1 @@
-Testing a theory
+Welcome to the Graphics2D wiki!
