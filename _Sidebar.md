@@ -1,17 +1,17 @@
 # Graphics2D
-## 1 Introduction
-## 2 Path
-## 3 Path Factories
-## 4 PathProcessor
-### 4.1 Stroke
-#### 4.1.1 Join Types
-#### 4.1.2 Cap Types
-### 4.2 Snip
-### 4.3 Dash
-## 5 Image
-### 5.1 Logical Operations
-### 5.2 Channel Operations
-### 5.3 Morphological Operations
-## 6 Rendering
-### 6.1 Masks
-### 6.2 Combining Masks
+## [1 Introduction](https://github.com/jphsd/graphics2d/wiki/1-Introduction)
+## [2 Path](https://github.com/jphsd/graphics2d/wiki/2-Path)
+## [3 Path Factories](https://github.com/jphsd/graphics2d/wiki/3-Path-Factories)
+## [4 PathProcessor](https://github.com/jphsd/graphics2d/wiki/4-PathProcessor)
+### [4.1 Stroke](https://github.com/jphsd/graphics2d/wiki/4.1-Stroke)
+#### [4.1.1 Join Types](https://github.com/jphsd/graphics2d/wiki/4.1.1-Join-Types)
+#### [4.1.2 Cap Types](https://github.com/jphsd/graphics2d/wiki/4.1.2-Cap-Types)
+### [4.2 Snip](https://github.com/jphsd/graphics2d/wiki/4.2-Snip)
+### [4.3 Dash](https://github.com/jphsd/graphics2d/wiki/4.3-Dash)
+## [5 Image](https://github.com/jphsd/graphics2d/wiki/5-Image)
+### [5.1 Logical Operations](https://github.com/jphsd/graphics2d/wiki/5.1-Logical-Operations)
+### [5.2 Channel Operations](https://github.com/jphsd/graphics2d/wiki/5.2-Channel-Operations)
+### [5.3 Morphological Operations](https://github.com/jphsd/graphics2d/wiki/5.3-Morphological-Operations)
+## [6 Rendering](https://github.com/jphsd/graphics2d/wiki/6-Rendering)
+### [6.1 Masks](https://github.com/jphsd/graphics2d/wiki/6.1-Masks)
+### [6.2 Combining Masks](https://github.com/jphsd/graphics2d/wiki/6.2-Combining-Masks)
