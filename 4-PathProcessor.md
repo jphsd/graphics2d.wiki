@@ -10,4 +10,4 @@ type PathProcessor interface {
 
 The Process() function takes a path (closed or otherwise) and returns a slice of paths (again, closed or otherwise) derived from the supplied path.
 
-The most important processor is the [Stroke]() processor. This converts any path to its outline. For a closed path, two closed paths will be generated and for an open path, a single closed path.
+The most important processor is the [Stroke](https://github.com/jphsd/graphics2d/wiki/4.1-Stroke) processor. This converts any path to its outline. For a closed path, two closed paths will be generated and for an open path, a single closed path.
