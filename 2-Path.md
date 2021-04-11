@@ -24,4 +24,4 @@ A path can be [closed](https://pkg.go.dev/github.com/jphsd/graphics2d#Close) whi
 ## Part
 Steps and parts are homomorphic and while only steps can be added to an existing path, a slice of parts to be converted into a path using [PartsToPath()](https://pkg.go.dev/github.com/jphsd/graphics2d#PartsToPath).
 
-While a step represents the next part of a trajectory from the current point, a part has both the start and end of the part of the trajectory. When a curve needs to be split, both the start and end are required and parts provide a way to do this easily.
+While a step represents the next part of a trajectory from the current point, a part has both the start and end of the part of the trajectory. When a curve needs to be [split](https://pkg.go.dev/github.com/jphsd/graphics2d/util#SplitCurve), both the start and end are required and parts provide a way to do this easily.
