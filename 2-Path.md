@@ -25,3 +25,15 @@ A path can be [closed](https://pkg.go.dev/github.com/jphsd/graphics2d#Close) whi
 Steps and parts are homomorphic and while only steps can be added to an existing path, a slice of parts to be converted into a path using [PartsToPath()](https://pkg.go.dev/github.com/jphsd/graphics2d#PartsToPath).
 
 While a step represents the next part of a trajectory from the current point, a part has both the start and end of the part of the trajectory. When a curve needs to be [split](https://pkg.go.dev/github.com/jphsd/graphics2d/util#SplitCurve), both the start and end are required and parts provide a way to do this easily.
+
+## [Bounds](https://pkg.go.dev/github.com/jphsd/graphics2d#Path.Bounds)
+The bounds of a path describe the bounding rectangle within which all the points on the path lie. It's not a 'tight' rectangle.
+
+## [Concatenation](https://pkg.go.dev/github.com/jphsd/graphics2d#Path.Concatenate)
+Two paths can be concatenated so long as neither of them are closed. If the end point of the first path isn't coincident with the start point of the second, a line step is created between them.
+
+## [Flattening](https://pkg.go.dev/github.com/jphsd/graphics2d#Path.Flatten)
+This is the process of converting a path composed of curves into one composed of lines. The parameter defines the acceptable error in performing the conversion.
+
+## [Simplification](https://pkg.go.dev/github.com/jphsd/graphics2d#Path.Simplify)
+Similar to flattening but the curves are preserved (although they may be split) and not reduced to lines. A simple curve is one that does not cross itself, maintains the same curvature sign over its entire length and has a t=0.5 value close to the centroid of its end and control points. It's intended use is for curve offsetting when stroking.
