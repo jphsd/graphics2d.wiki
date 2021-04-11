@@ -5,7 +5,7 @@ Paths are the fundamental object in the graphics2d package.
 Each path represents a single 1-dimensional trajectory on the 2d plane.
 
 ## Step
-A path is composed of zero or more steps. Each step represents a part of the trajectory. A path with zero steps is a point.
+A path is composed of zero or more [steps](https://pkg.go.dev/github.com/jphsd/graphics2d#AddStep). Each step represents a part of the trajectory. A path with zero steps is a point.
 
 A step has one or more points in it. The last point is the end location of that part of the trajectory. Steps with more than one point in them represent polynomial curves.
 
@@ -19,7 +19,7 @@ A step has one or more points in it. The last point is the end location of that 
 
 The additional points, prior to the last one, are called control points. There's no limit to the number of control points that can be specified although there's not much call for curves greater than Pentic.
 
-A path can be closed which creates a line step from the current point to the beginning of the path. Once a path has been closed, it can no longer be added to. A closed path encompasses an area (assuming the path isn't just a line, in which case the area will be zero).
+A path can be [closed](https://pkg.go.dev/github.com/jphsd/graphics2d#Close) which creates a line step from the current point to the beginning of the path. Once a path has been closed, it can no longer be added to. A closed path encompasses an area (assuming the path isn't just a line, in which case the area will be zero).
 
 ## Part
 Steps and parts are homomorphic and while only steps can be added to an existing path, a slice of parts to be converted into a path using [PartsToPath()](https://pkg.go.dev/github.com/jphsd/graphics2d#PartsToPath).
