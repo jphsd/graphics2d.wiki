@@ -1,1 +1,1 @@
-# 6 Image
+# Image
