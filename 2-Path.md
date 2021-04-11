@@ -36,4 +36,4 @@ Two paths can be concatenated so long as neither of them are closed. If the end 
 This is the process of converting a path composed of curves into one composed of lines. The parameter defines the acceptable error in performing the conversion.
 
 ## [Simplification](https://pkg.go.dev/github.com/jphsd/graphics2d#Path.Simplify)
-Similar to flattening but the curves are preserved (although they may be split) and not reduced to lines. A simple curve is one that does not cross itself, maintains the same curvature sign over its entire length and has a t=0.5 value close to the centroid of its end and control points. It's intended use is for curve offsetting when stroking.
+Similar to flattening but the curves are preserved (although they may be split) and not reduced to lines. A simple curve is one that does not cross itself, maintains the same curvature sign over its entire length and has a t=0.5 value close to the centroid of its end and control points. It's intended use is for curve offsetting when applying a path processor.
