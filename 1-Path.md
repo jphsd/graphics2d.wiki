@@ -1,5 +1,3 @@
-# Path
-
 Paths are the fundamental object in the graphics2d package.
 
 Each path represents a single 1-dimensional trajectory on the 2d plane.
