@@ -1,5 +1,3 @@
-# PathProcessor
-
 The PathProcessor interface forms the core of the operations that can be performed on a path.
 
 ```
