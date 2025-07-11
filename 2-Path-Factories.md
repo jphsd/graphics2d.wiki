@@ -1,5 +1,3 @@
-# Path Factories
-
 A variety of functions are provided to simplify path creation:
 * [Arc](https://pkg.go.dev/github.com/jphsd/graphics2d#Arc) - part of a circle. Comes in Open, Chord and Pie forms (the last two are closed)
 * [Curve](https://pkg.go.dev/github.com/jphsd/graphics2d#Curve) - polynomial curve
